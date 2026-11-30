@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أثارة من علم — فهرس القناة</title>
+<meta name="description" content="فهرس قناة «أثارة من علم» على تيليجرام: كتب وبحوث وفوائد وصوتيات وروابط، مصنفة ومرتبة للبحث.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f1e7; --card:#fffdf8; --ink:#2a2620; --muted:#7a7064; --line:#e4dccd;
+  --accent:#1f5f4f; --accent-soft:#e3efe9; --gold:#a8782c; --gold-soft:#f5ead6;
+  --shadow:0 1px 2px rgba(60,45,20,.06),0 4px 14px rgba(60,45,20,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#16140f;--card:#1f1c16;--ink:#ece5d8;--muted:#a1978a;--line:#332e25;
+    --accent:#6fbfa6;--accent-soft:#1d3029;--gold:#d6a85a;--gold-soft:#2e2618;--shadow:none}
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.7}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+
+header{padding:34px 0 22px;text-align:center;border-bottom:1px solid var(--line);
+  background:radial-gradient(ellipse at top,var(--gold-soft),transparent 70%)}
+.mark{font-family:Amiri,serif;font-size:15px;color:var(--gold);letter-spacing:.5px}
+h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(30px,7vw,44px);margin:2px 0 6px;color:var(--accent)}
+.tag{color:var(--muted);font-size:15px;max-width:560px;margin:0 auto}
+.stats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px;font-size:13px}
+.stats span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px 12px}
+.join{display:inline-flex;align-items:center;gap:6px;margin-top:14px;background:var(--accent);color:#fff;
+  text-decoration:none;padding:8px 18px;border-radius:99px;font-weight:600;font-size:14px}
+@media (prefers-color-scheme:dark){.join{color:#0d1d18}}
+
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);
+  backdrop-filter:blur(8px);padding:12px 0 8px;border-bottom:1px solid var(--line)}
+.search{display:flex;gap:8px}
+.search input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);
+  border-radius:12px;background:var(--card);color:var(--ink);outline:none}
+.search input:focus{border-color:var(--accent)}
+.search select{font:inherit;font-size:14px;padding:0 10px;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);color:var(--ink)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:99px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+.chip b{font-weight:500;color:var(--muted);margin-inline-start:4px;font-size:12px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip.on b{color:#ffffffb0}
+@media (prefers-color-scheme:dark){.chip.on{color:#0d1d18}.chip.on b{color:#0d1d18aa}}
+.chips.topics .chip.on{background:var(--gold);border-color:var(--gold)}
+
+.summary{color:var(--muted);font-size:13.5px;margin:14px 0 8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.clear{background:none;border:0;color:var(--accent);font:inherit;font-size:13.5px;cursor:pointer;padding:0}
+
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));padding-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 12px;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.top{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
+.type{display:inline-flex;align-items:center;gap:5px;background:var(--accent-soft);color:var(--accent);
+  border-radius:8px;padding:2px 9px;font-weight:600}
+.top .date{margin-inline-start:auto}
+.card h3{font-family:Amiri,serif;font-size:19px;line-height:1.55;margin:0;font-weight:700;word-break:break-word}
+.excerpt{font-size:14px;color:var(--muted);margin:0;white-space:pre-line;word-break:break-word;
+  display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card.open .excerpt{-webkit-line-clamp:unset}
+.more{align-self:flex-start;background:none;border:0;color:var(--accent);font:inherit;font-size:13px;padding:0;cursor:pointer}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.meta .t{background:var(--gold-soft);color:var(--gold);border-radius:6px;padding:1px 8px}
+.meta .f{color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:0 7px;direction:ltr}
+.actions{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.btn{flex:1;text-align:center;text-decoration:none;font-size:13.5px;font-weight:600;border-radius:10px;padding:7px 10px;
+  border:1px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.btn.primary{color:#0d1d18}}
+mark{background:var(--gold-soft);color:inherit;border-radius:3px;padding:0 1px}
+
+.state{text-align:center;color:var(--muted);padding:50px 10px}
+.loadmore{display:block;margin:4px auto 30px;font:inherit;font-weight:600;background:var(--card);color:var(--accent);
+  border:1px solid var(--accent);border-radius:99px;padding:8px 24px;cursor:pointer}
+footer{text-align:center;color:var(--muted);font-size:12.5px;padding:18px 0 30px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="mark">﴿ أَوْ أَثَارَةٍ مِّنْ عِلْمٍ ﴾</div>
+    <h1 id="title">أثارة من علم</h1>
+    <p class="tag">فهرس قناة تيليجرام: كتب، وبحوث، وفوائد، وصوتيات، وروابط، مصنَّفة موضوعيًّا لتيسير البحث والوصول.</p>
+    <div class="stats" id="stats"></div>
+    <a class="join" id="join" href="https://t.me/ataarah" target="_blank" rel="noopener">انضم إلى القناة ↗</a>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="search">
+      <input id="q" type="search" placeholder="ابحث في العناوين والنصوص…" autocomplete="off">
+      <select id="sort" aria-label="الترتيب">
+        <option value="new">الأحدث</option>
+        <option value="old">الأقدم</option>
+        <option value="az">العنوان</option>
+        <option value="big">الأكبر حجمًا</option>
+        <option value="small">الأصغر حجمًا</option>
+      </select>
+    </div>
+    <div class="chips" id="types"></div>
+    <div class="chips topics" id="topics"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="summary"><span id="count"></span><button class="clear" id="clear" hidden>مسح التصفية ✕</button></div>
+  <div class="grid" id="grid"></div>
+  <div class="state" id="state">جاري تحميل الفهرس…</div>
+  <button class="loadmore" id="loadmore" hidden>عرض المزيد</button>
+</main>
+
+<footer class="wrap" id="foot"></footer>
+
+<script>
+const ICONS = {'كتاب':'📕','بحث':'📄','صوتية':'🎧','مرئي':'🎬','رابط':'🔗','فائدة':'💡','مقال':'📝','شعر':'🪶'};
+const TYPE_ORDER = ['كتاب','بحث','صوتية','فائدة','مقال','شعر','رابط','مرئي'];
+const PAGE = 30;
+let DATA = {posts:[]}, view = [], shown = 0;
+const st = {q:'', type:null, topic:null, sort:'new'};
+const $ = id => document.getElementById(id);
+
+const norm = s => (s||'').replace(/[ً-ْٰـ]/g,'').replace(/[أإآٱ]/g,'ا')
+  .replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase();
+const esc = s => (s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtSize = b => !b ? '' : b < 1024**2 ? (b/1024).toFixed(0)+' KB' : b < 1024**3 ? (b/1024**2).toFixed(1)+' MB' : (b/1024**3).toFixed(2)+' GB';
+const fmtDate = d => d ? new Date(d).toLocaleDateString('ar-EG-u-nu-latn',{year:'numeric',month:'short',day:'numeric'}) : '';
+const hijri = d => { try { return new Date(d).toLocaleDateString('ar-SA-u-ca-islamic-umalqura-nu-latn',{year:'numeric',month:'long',day:'numeric'}); } catch { return ''; } };
+
+function highlight(text, terms){
+  let h = esc(text);
+  if (!terms.length) return h;
+  // تمييز تقريبي: يطابق الكلمات كما كُتبت
+  for (const t of terms) {
+    if (t.length < 2) continue;
+    const re = new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi');
+    h = h.replace(re, m => `<mark>${m}</mark>`);
+  }
+  return h;
+}
+
+function chipRow(el, items, key, all){
+  el.innerHTML = `<button class="chip ${st[key]===null?'on':''}" data-v="">${all}</button>` +
+    items.map(([v,n]) => `<button class="chip ${st[key]===v?'on':''}" data-v="${esc(v)}">${key==='type'?(ICONS[v]||'')+' ':''}${esc(v)}<b>${n}</b></button>`).join('');
+  el.onclick = e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    st[key] = b.dataset.v || null; apply();
+  };
+}
+
+function counts(list, f){
+  const m = new Map();
+  for (const p of list) for (const v of [].concat(f(p))) m.set(v,(m.get(v)||0)+1);
+  return m;
+}
+
+function apply(){
+  const terms = norm(st.q).split(/\s+/).filter(Boolean);
+  const textMatch = p => !terms.length || terms.every(t => p._s.includes(t));
+  const base = DATA.posts.filter(textMatch);
+
+  // عدّادات تتأثر بالتصفية الأخرى
+  const tc = counts(base.filter(p => !st.topic || p.topics.includes(st.topic)), p => p.type);
+  const pc = counts(base.filter(p => !st.type || p.type === st.type), p => p.topics);
+  chipRow($('types'), TYPE_ORDER.filter(t => tc.get(t)).map(t => [t, tc.get(t)]).concat(
+    [...tc].filter(([t]) => !TYPE_ORDER.includes(t))), 'type', 'كل الأنواع');
+  chipRow($('topics'), [...pc].sort((a,b) => (a[0]==='متفرقات')-(b[0]==='متفرقات') || b[1]-a[1]), 'topic', 'كل الموضوعات');
+
+  view = base.filter(p => (!st.type || p.type === st.type) && (!st.topic || p.topics.includes(st.topic)));
+  const size = p => p.file?.size || 0;
+  const by = {
+    new:(a,b)=>b.id-a.id, old:(a,b)=>a.id-b.id,
+    az:(a,b)=>a.title.localeCompare(b.title,'ar'),
+    big:(a,b)=>size(b)-size(a), small:(a,b)=>(size(a)||1e15)-(size(b)||1e15)
+  }[st.sort];
+  view.sort(by);
+
+  $('count').textContent = `عرض ${view.length} من أصل ${DATA.posts.length} منشورًا`;
+  $('clear').hidden = !(st.q || st.type || st.topic);
+  $('grid').innerHTML = ''; shown = 0; more(terms);
+  $('state').hidden = view.length > 0;
+  if (!view.length) $('state').textContent = 'لا توجد نتائج مطابقة.';
+  const u = new URLSearchParams();
+  if (st.q) u.set('q', st.q); if (st.type) u.set('type', st.type); if (st.topic) u.set('topic', st.topic);
+  if (st.sort !== 'new') u.set('sort', st.sort);
+  history.replaceState(null, '', u.toString() ? '?' + u : location.pathname);
+}
+
+function card(p, terms){
+  const ch = DATA.channel || 'ataarah';
+  const post = `https://t.me/${ch}/${p.id}`;
+  const ext = p.file?.ext ? p.file.ext.toUpperCase() : '';
+  const bits = [ext, fmtSize(p.file?.size), p.duration].filter(Boolean).join(' · ');
+  const showText = p.text && norm(p.text).trim() !== norm(p.title).trim();
+  const link = p.url || (p.links||[])[0];
+  const primary = p.type === 'رابط' && link
+    ? `<a class="btn primary" href="${esc(link)}" target="_blank" rel="noopener">فتح الرابط ↗</a>`
+    : `<a class="btn primary" href="${post}" target="_blank" rel="noopener">${p.file ? (p.type==='صوتية'?'استماع':'تحميل') + ' من القناة' : 'فتح في القناة'}</a>`;
+  const second = p.type === 'رابط' && link ? `<a class="btn" href="${post}" target="_blank" rel="noopener">المنشور</a>` : '';
+  return `<article class="card">
+    <div class="top"><span class="type">${ICONS[p.type]||'•'} ${esc(p.type)}</span>
+      ${p.performer ? `<span>${esc(p.performer)}</span>` : ''}
+      <span class="date" title="${esc(hijri(p.date))}">${fmtDate(p.date)}</span></div>
+    <h3>${highlight(p.title, terms)}</h3>
+    ${showText ? `<p class="excerpt">${highlight(p.text, terms)}</p>` + (p.text.length > 220 ? '<button class="more">المزيد</button>' : '') : ''}
+    <div class="meta">${p.topics.map(t => `<span class="t">${esc(t)}</span>`).join('')}${bits ? `<span class="f">${esc(bits)}</span>` : ''}</div>
+    <div class="actions">${primary}${second}</div>
+  </article>`;
+}
+
+function more(terms = norm(st.q).split(/\s+/).filter(Boolean)){
+  const next = view.slice(shown, shown + PAGE);
+  $('grid').insertAdjacentHTML('beforeend', next.map(p => card(p, terms)).join(''));
+  shown += next.length;
+  $('loadmore').hidden = shown >= view.length;
+}
+
+$('grid').onclick = e => {
+  const b = e.target.closest('.more'); if (!b) return;
+  const c = b.closest('.card'); c.classList.toggle('open');
+  b.textContent = c.classList.contains('open') ? 'أقل' : 'المزيد';
+};
+$('loadmore').onclick = () => more();
+let tmr; $('q').oninput = e => { clearTimeout(tmr); tmr = setTimeout(() => { st.q = e.target.value.trim(); apply(); }, 180); };
+$('sort').onchange = e => { st.sort = e.target.value; apply(); };
+$('clear').onclick = () => { st.q=''; st.type=null; st.topic=null; $('q').value=''; apply(); };
+
+(async () => {
+  const u = new URLSearchParams(location.search);
+  st.q = u.get('q') || ''; st.type = u.get('type'); st.topic = u.get('topic'); st.sort = u.get('sort') || 'new';
+  $('q').value = st.q; $('sort').value = st.sort;
+  try {
+    const r = await fetch('posts.json?t=' + Date.now());
+    if (!r.ok) throw new Error(r.status);
+    DATA = await r.json();
+  } catch {
+    $('state').textContent = 'لم يُبنَ الفهرس بعد. شغّل مهمة «تحديث الفهرس» من تبويب Actions في GitHub، ثم أعد تحميل الصفحة بعد دقيقة.';
+    return;
+  }
+  for (const p of DATA.posts) { p.topics = p.topics || ['متفرقات']; p._s = norm([p.title, p.text, p.file?.name, p.performer, p.type, ...p.topics].join(' ')); }
+  if (DATA.title) { $('title').textContent = DATA.title; document.title = DATA.title + ' — فهرس القناة'; }
+  if (DATA.channel) $('join').href = 'https://t.me/' + DATA.channel;
+  const tc = counts(DATA.posts, p => p.type);
+  $('stats').innerHTML = `<span>${DATA.posts.length} منشورًا</span>` +
+    TYPE_ORDER.filter(t => tc.get(t)).slice(0,4).map(t => `<span>${ICONS[t]} ${tc.get(t)} ${t}</span>`).join('');
+  $('foot').innerHTML = `آخر تحديث: ${fmtDate(DATA.updated)} — يُحدَّث الفهرس تلقائيًّا كل ساعة من <a href="https://t.me/${esc(DATA.channel||'ataarah')}">القناة</a>`;
+  apply();
+})();
+</script>
+</body>
+</html>
