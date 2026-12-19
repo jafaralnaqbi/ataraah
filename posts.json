@@ -1,9 +1,37 @@
 {
  "channel": "ataarah",
  "title": "أثارة من علم",
- "updated": "2026-12-19T14:30:38.941Z",
- "count": 122,
+ "updated": "2026-12-19T14:45:36.089Z",
+ "count": 124,
  "posts": [
+  {
+   "id": 2465,
+   "date": "2026-12-19T14:32:00.000Z",
+   "text": "https://rawy.net/get",
+   "links": [
+    "https://rawy.net/get"
+   ],
+   "hasPhoto": true,
+   "title": "rawy.net/get",
+   "type": "رابط",
+   "topics": [
+    "متفرقات"
+   ]
+  },
+  {
+   "id": 2464,
+   "date": "2026-12-19T14:31:38.000Z",
+   "text": "https://dralhoshan.com/word",
+   "links": [
+    "https://dralhoshan.com/word"
+   ],
+   "hasPhoto": true,
+   "title": "dralhoshan.com/word",
+   "type": "رابط",
+   "topics": [
+    "متفرقات"
+   ]
+  },
   {
    "id": 2463,
    "date": "2026-12-19T14:25:47.000Z",
@@ -104,11 +132,11 @@
     "https://t.me/manhajiyyat/3156"
    ],
    "title": "📂 فهرس الملفات pdf.",
-   "type": "مقال",
+   "type": "فائدة",
    "topics": [
-    "أصول الفقه",
-    "الفقه",
-    "الحديث وعلومه"
+    "الحديث وعلومه",
+    "التفسير وعلوم القرآن",
+    "الفكر والتزكية"
    ]
   },
   {
