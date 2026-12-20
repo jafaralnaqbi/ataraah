@@ -1,9 +1,42 @@
 {
  "channel": "ataarah",
  "title": "أثارة من علم",
- "updated": "2026-12-19T18:30:38.224Z",
- "count": 126,
+ "updated": "2026-12-20T20:00:43.673Z",
+ "count": 128,
  "posts": [
+  {
+   "id": 2469,
+   "date": "2026-12-20T19:55:09.000Z",
+   "file": {
+    "name": "قناة أ.د.مرضي بن مشوح العنزي.pdf",
+    "ext": "pdf",
+    "size": 183756237,
+    "mime": "application/pdf"
+   },
+   "title": "قناة أ.د.مرضي بن مشوح العنزي",
+   "type": "كتاب",
+   "topics": [
+    "متفرقات"
+   ]
+  },
+  {
+   "id": 2468,
+   "date": "2026-12-20T19:54:26.000Z",
+   "text": "نونية القحطاني كاملة بصوت فارس عباد",
+   "kind": "audio",
+   "file": {
+    "name": "347_Fares3abbad_NooniatAlQa7tany.mp3",
+    "ext": "mp3",
+    "size": 39902464
+   },
+   "duration": "82:56",
+   "performer": "Select Scholar",
+   "title": "347 Fares3abbad NooniatAlQa7tany",
+   "type": "صوتية",
+   "topics": [
+    "متفرقات"
+   ]
+  },
   {
    "id": 2467,
    "date": "2026-12-19T18:16:17.000Z",
